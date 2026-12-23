@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Nuestro Jardín Encantado ❤️</title>
+
+    <link rel="stylesheet" href="estilos.css">
+    <script src="main.js" defer></script>
+</head>
+
+<body>
+
+    <!-- PANTALLA DE BIENVENIDA -->
+    <section id="bienvenida" class="bienvenida">
+
+        <div class="estrellas"></div>
+
+        <div class="carta-bienvenida">
+
+            <div class="corazon">❤️</div>
+
+            <h1>Para mi princesa</h1>
+
+            <p>
+                Dicen que los jardines más hermosos
+                están llenos de flores...
+            </p>
+
+            <p>
+                Pero el mío comenzó a florecer
+                desde el día en que llegaste a mi vida.
+            </p>
+
+            <p>
+                Por eso creé este pequeño mundo para ti.
+            </p>
+
+            <p>
+                Cada flor guarda un pedacito
+                de nuestra historia.
+            </p>
+
+            <h2>¿Quieres descubrirlo? 💕</h2>
+
+            <button id="btnEntrar" class="boton-magico">
+                🌷 Entrar a nuestro jardín
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- JARDÍN PRINCIPAL -->
+    <main id="jardin" class="jardin oculto">
+
+        <div class="sol"></div>
+        <div class="luna"></div>
+
+        <div class="nube nube1"></div>
+        <div class="nube nube2"></div>
+
+        <header class="titulo-jardin">
+            <h1>🌸 Nuestro Jardín Encantado 🌸</h1>
+            <p>Cada flor tiene algo especial para ti ❤️</p>
+        </header>
+
+        <button id="btnNoche" class="boton-noche">
+            🌙
+        </button>
+
+        <!-- Mariposas -->
+        <div class="mariposa mariposa1">🦋</div>
+        <div class="mariposa mariposa2">🦋</div>
+        <div class="mariposa mariposa3">🦋</div>
+
+        <!-- Flores -->
+        <section class="zona-flores" id="zonaFlores">
+
+            <button class="flor" data-id="1">
+                <span class="flor-dibujo">🌹</span>
+                <span class="flor-nombre">Nuestro comienzo</span>
+            </button>
+
+            <button class="flor" data-id="2">
+                <span class="flor-dibujo">🌷</span>
+                <span class="flor-nombre">Lo que amo de ti</span>
+            </button>
+
+            <button class="flor" data-id="3">
+                <span class="flor-dibujo">🌻</span>
+                <span class="flor-nombre">Nuestro recuerdo</span>
+            </button>
+
+            <button class="flor" data-id="4">
+                <span class="flor-dibujo">🌸</span>
+                <span class="flor-nombre">Gracias por existir</span>
+            </button>
+
+            <button class="flor" data-id="5">
+                <span class="flor-dibujo">🪻</span>
+                <span class="flor-nombre">Nuestros sueños</span>
+            </button>
+
+            <button class="flor" data-id="6">
+                <span class="flor-dibujo">🌼</span>
+                <span class="flor-nombre">Mi promesa</span>
+            </button>
+
+        </section>
+
+        <!-- Flor secreta -->
+        <button id="florSecreta" class="flor-secreta oculto">
+            <span>🌟</span>
+            <small>Una última sorpresa</small>
+        </button>
+
+        <div class="pasto"></div>
+
+        <div id="particulas" class="particulas"></div>
+
+    </main>
+
+
+    <!-- CARTA DE RECUERDOS -->
+    <div id="modal" class="modal oculto">
+
+        <div class="contenido-modal">
+
+            <button id="cerrarModal" class="cerrar">
+                ✕
+            </button>
+
+            <div id="iconoModal" class="icono-modal">
+                🌹
+            </div>
+
+            <h2 id="tituloModal"></h2>
+
+            <p id="mensajeModal"></p>
+
+            <div class="decoracion-modal">
+                ✨ ❤️ ✨
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

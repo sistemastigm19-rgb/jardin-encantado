@@ -1,0 +1,750 @@
+/* =========================
+   ESTILOS GENERALES
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    overflow-x: hidden;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.oculto {
+    display: none !important;
+}
+
+
+/* =========================
+   BIENVENIDA
+========================= */
+
+.bienvenida {
+    min-height: 100vh;
+    min-height: 100dvh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 25px;
+
+    background: linear-gradient(
+        135deg,
+        #25183d,
+        #59437a,
+        #a578aa
+    );
+
+    position: relative;
+    overflow: hidden;
+}
+
+.carta-bienvenida {
+    background: rgba(255, 255, 255, 0.93);
+
+    max-width: 500px;
+    width: 100%;
+
+    padding: 40px 30px;
+
+    border-radius: 30px;
+
+    text-align: center;
+
+    box-shadow:
+        0 0 40px rgba(255, 182, 233, 0.4);
+
+    animation: aparecer 1.5s ease;
+
+    position: relative;
+    z-index: 2;
+}
+
+.corazon {
+    font-size: 55px;
+    animation: latido 1.5s infinite;
+}
+
+.carta-bienvenida h1 {
+    color: #ae4d86;
+    margin: 20px 0;
+    font-size: 29px;
+}
+
+.carta-bienvenida p {
+    color: #654c67;
+
+    line-height: 1.8;
+
+    margin: 15px 0;
+}
+
+.carta-bienvenida h2 {
+    color: #ba649b;
+    font-size: 20px;
+    margin-top: 25px;
+}
+
+.boton-magico {
+    margin-top: 25px;
+
+    padding: 15px 30px;
+
+    border: none;
+    border-radius: 50px;
+
+    color: white;
+    font-size: 16px;
+
+    background: linear-gradient(
+        45deg,
+        #ff86b7,
+        #ba83ed
+    );
+
+    box-shadow: 0 5px 20px #ff86b770;
+
+    transition: transform 0.3s;
+}
+
+.boton-magico:hover {
+    transform: scale(1.08);
+}
+
+
+/* =========================
+   JARDÍN
+========================= */
+
+.jardin {
+    min-height: 100vh;
+    min-height: 100dvh;
+
+    position: relative;
+    overflow: hidden;
+
+    background: linear-gradient(
+        to bottom,
+        #a9dcff 0%,
+        #fbd5ef 55%,
+        #d0f2ba 100%
+    );
+
+    transition: background 1.5s ease;
+}
+
+.titulo-jardin {
+    position: relative;
+    z-index: 5;
+
+    text-align: center;
+    padding: 45px 15px;
+}
+
+.titulo-jardin h1 {
+    color: #a54b86;
+
+    font-size: clamp(25px, 5vw, 40px);
+
+    text-shadow: 0 0 15px white;
+}
+
+.titulo-jardin p {
+    margin-top: 12px;
+    color: #75567c;
+}
+
+
+/* =========================
+   SOL Y LUNA
+========================= */
+
+.sol {
+    position: absolute;
+
+    width: 100px;
+    height: 100px;
+
+    top: 110px;
+    right: 12%;
+
+    background: #ffe89b;
+
+    border-radius: 50%;
+
+    box-shadow:
+        0 0 35px #ffe89b,
+        0 0 90px #ffe89b90;
+
+    animation: brillo 4s infinite alternate;
+}
+
+.luna {
+    display: none;
+
+    position: absolute;
+    top: 100px;
+    right: 12%;
+
+    width: 90px;
+    height: 90px;
+
+    border-radius: 50%;
+
+    background: #fff5d6;
+
+    box-shadow: 0 0 35px #fff5d6;
+}
+
+
+/* =========================
+   NUBES
+========================= */
+
+.nube {
+    position: absolute;
+
+    width: 150px;
+    height: 50px;
+
+    background: rgba(255, 255, 255, 0.8);
+
+    border-radius: 50px;
+
+    animation: moverNube 25s linear infinite;
+}
+
+.nube::before,
+.nube::after {
+    content: "";
+
+    position: absolute;
+
+    background: inherit;
+    border-radius: 50%;
+}
+
+.nube::before {
+    width: 80px;
+    height: 80px;
+
+    top: -40px;
+    left: 20px;
+}
+
+.nube::after {
+    width: 65px;
+    height: 65px;
+
+    top: -25px;
+    right: 15px;
+}
+
+.nube1 {
+    top: 27%;
+    left: -200px;
+}
+
+.nube2 {
+    top: 43%;
+    left: -250px;
+
+    animation-delay: -12s;
+    animation-duration: 35s;
+}
+
+
+/* =========================
+   FLORES
+========================= */
+
+.zona-flores {
+    position: relative;
+
+    z-index: 3;
+
+    width: min(1000px, 94%);
+    min-height: 340px;
+
+    margin: 60px auto 0;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 55px 25px;
+
+    justify-items: center;
+    align-items: center;
+}
+
+.flor {
+    background: transparent;
+    border: none;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    gap: 12px;
+
+    animation: balanceo 3s ease-in-out infinite;
+
+    transition: filter 0.3s;
+}
+
+.flor:nth-child(2) {
+    animation-delay: 0.5s;
+}
+
+.flor:nth-child(3) {
+    animation-delay: 1s;
+}
+
+.flor:nth-child(4) {
+    animation-delay: 1.5s;
+}
+
+.flor:nth-child(5) {
+    animation-delay: 2s;
+}
+
+.flor:nth-child(6) {
+    animation-delay: 2.5s;
+}
+
+.flor-dibujo {
+    font-size: clamp(60px, 10vw, 100px);
+
+    display: block;
+
+    transition: transform 0.3s;
+}
+
+.flor:hover .flor-dibujo,
+.flor:focus-visible .flor-dibujo {
+    transform: scale(1.25);
+}
+
+.flor-nombre {
+    padding: 8px 12px;
+
+    background: #ffffffcc;
+
+    border-radius: 20px;
+
+    color: #a34e86;
+
+    font-size: 14px;
+
+    box-shadow: 0 4px 12px #00000015;
+}
+
+.flor.descubierta .flor-dibujo {
+    filter: drop-shadow(0 0 15px gold);
+}
+
+
+/* =========================
+   MARIPOSAS
+========================= */
+
+.mariposa {
+    position: absolute;
+
+    font-size: 35px;
+
+    z-index: 4;
+
+    pointer-events: none;
+
+    animation: volar 10s ease-in-out infinite alternate;
+}
+
+.mariposa1 {
+    top: 35%;
+    left: 15%;
+}
+
+.mariposa2 {
+    top: 55%;
+    right: 20%;
+
+    animation-delay: -3s;
+}
+
+.mariposa3 {
+    top: 70%;
+    left: 45%;
+
+    animation-delay: -6s;
+}
+
+
+/* =========================
+   PASTO
+========================= */
+
+.pasto {
+    position: absolute;
+
+    bottom: 0;
+
+    width: 100%;
+    height: 140px;
+
+    background: linear-gradient(
+        to top,
+        #5fb979,
+        #9edb87,
+        transparent
+    );
+
+    pointer-events: none;
+}
+
+
+/* =========================
+   MODAL
+========================= */
+
+.modal {
+    position: fixed;
+    inset: 0;
+
+    background: rgba(36, 20, 49, 0.65);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+
+    z-index: 100;
+}
+
+.contenido-modal {
+    width: 100%;
+    max-width: 450px;
+
+    background: #fff9fc;
+
+    border: 3px solid #ffd0e7;
+    border-radius: 30px;
+
+    padding: 40px 30px;
+
+    text-align: center;
+
+    position: relative;
+
+    box-shadow:
+        0 0 30px #ffa7d6,
+        0 0 70px #ffa7d650;
+
+    animation: aparecer 0.5s ease;
+}
+
+.cerrar {
+    position: absolute;
+
+    top: 15px;
+    right: 20px;
+
+    background: none;
+    border: none;
+
+    font-size: 23px;
+
+    color: #a64e85;
+}
+
+.icono-modal {
+    font-size: 65px;
+    margin-bottom: 20px;
+}
+
+.contenido-modal h2 {
+    color: #b44c89;
+
+    margin-bottom: 20px;
+}
+
+.contenido-modal p {
+    color: #73566c;
+
+    line-height: 1.9;
+    white-space: pre-line;
+}
+
+.decoracion-modal {
+    margin-top: 25px;
+    font-size: 22px;
+}
+
+
+/* =========================
+   FLOR SECRETA
+========================= */
+
+.flor-secreta {
+    position: relative;
+    z-index: 5;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    margin: 35px auto 150px;
+
+    border: none;
+    background: transparent;
+
+    animation: brillo 2s infinite alternate;
+}
+
+.flor-secreta span {
+    font-size: 85px;
+}
+
+.flor-secreta small {
+    background: white;
+
+    padding: 10px 20px;
+
+    border-radius: 20px;
+
+    color: #ae7d29;
+}
+
+
+/* =========================
+   MODO NOCHE
+========================= */
+
+.boton-noche {
+    position: absolute;
+
+    top: 20px;
+    right: 20px;
+
+    border: none;
+    border-radius: 50%;
+
+    width: 50px;
+    height: 50px;
+
+    background: #ffffffcc;
+
+    font-size: 25px;
+
+    z-index: 10;
+}
+
+.jardin.noche {
+    background: linear-gradient(
+        to bottom,
+        #101329,
+        #32345e,
+        #586b78
+    );
+}
+
+.noche .sol {
+    display: none;
+}
+
+.noche .luna {
+    display: block;
+}
+
+.noche .titulo-jardin h1,
+.noche .titulo-jardin p {
+    color: #fff3fa;
+}
+
+.noche .nube {
+    opacity: 0.2;
+}
+
+
+/* =========================
+   PARTÍCULAS
+========================= */
+
+.particulas {
+    position: absolute;
+    inset: 0;
+
+    pointer-events: none;
+    overflow: hidden;
+
+    z-index: 2;
+}
+
+.particula {
+    position: absolute;
+
+    color: #fff7a8;
+
+    font-size: 15px;
+
+    animation: flotar 5s linear infinite;
+}
+
+
+/* =========================
+   ANIMACIONES
+========================= */
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(30px) scale(0.95);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+@keyframes latido {
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.2);
+    }
+}
+
+@keyframes balanceo {
+    0%, 100% {
+        transform: rotate(-5deg);
+    }
+
+    50% {
+        transform: rotate(5deg);
+    }
+}
+
+@keyframes volar {
+    0% {
+        transform: translate(0, 0) rotate(-10deg);
+    }
+
+    50% {
+        transform: translate(60px, -45px) rotate(15deg);
+    }
+
+    100% {
+        transform: translate(-30px, 30px) rotate(-10deg);
+    }
+}
+
+@keyframes moverNube {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(calc(100vw + 300px));
+    }
+}
+
+@keyframes brillo {
+    from {
+        filter: brightness(1);
+    }
+
+    to {
+        filter: brightness(1.4);
+    }
+}
+
+@keyframes flotar {
+    0% {
+        transform: translateY(0);
+        opacity: 0;
+    }
+
+    30% {
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(-150px);
+        opacity: 0;
+    }
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 600px) {
+
+    .carta-bienvenida {
+        padding: 30px 20px;
+    }
+
+    .carta-bienvenida h1 {
+        font-size: 25px;
+    }
+
+    .titulo-jardin {
+        padding-top: 85px;
+    }
+
+    .zona-flores {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+        gap: 45px 12px;
+
+        margin-top: 55px;
+        margin-bottom: 80px;
+    }
+
+    .flor-dibujo {
+        font-size: 65px;
+    }
+
+    .flor-nombre {
+        font-size: 12px;
+    }
+
+    .sol,
+    .luna {
+        width: 65px;
+        height: 65px;
+
+        top: 165px;
+    }
+
+    .contenido-modal {
+        padding: 35px 22px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
